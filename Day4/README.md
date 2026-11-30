@@ -1,37 +1,35 @@
-Sweet Crumbs Home Bakery Chatbot 🍰
+# Day 5 – AI Agents and Tool Calling
 
-A simple AI-powered chatbot built using Python that helps customers check bakery prices, opening hours and place cake orders through conversation.
+## Objective
+To learn tool calling, structured data extraction, order saving, chat memory and agent evaluation using LangChain.
 
- Technologies Used
-- Python & Google Colab
-- Groq API (Llama 3.3 70B)
-- LangChain & LangGraph
+## Tasks Completed
+
+**Task 1 – Bakery Order Agent**
+- Created a bakery chatbot using Groq.
+- Connected Google Sheets to store customer orders.
+- Added tools for price calculation, opening hours and order logging.
+- Tested order validation and chat history.
+
+**Task 2 – Teddy Bear Shop Tools**
+- Created tools to check teddy bear prices and availability.
+- Extracted customer enquiries into structured data using Pydantic.
+- Saved enquiries into a CSV file.
+
+**Task 3 – Tool Calling**
+- Tested agents with good and bad tool descriptions.
+- Observed how tool descriptions affect the agent's tool usage.
+- Tracked model calls and tool calls.
+
+## Technologies Used
+- Python
+- Google Colab
+- LangChain
+- Groq API
+- Google Sheets
 - Pydantic
-- gspread & Google Sheets
-Features
-- Checks cake prices and calculates totals.
-- Provides bakery opening hours.
-- Collects customer details for orders.
-- Supports eggless cake requests.
-- Validates order details using Pydantic.
-- Automatically saves orders to Google Sheets.
-- Maintains conversation history during the session.
-Menu
-| Item | Price |
-|---|---:|
-| Plum Cake | ₹500 |
-| Chocolate Cake | ₹650 |
-| Cupcake | ₹80 |
-Working
-1. The customer sends a message to the chatbot.
-2. The AI agent understands the request and selects the appropriate tool.
-3. `get_price` calculates prices and `is_open` checks bakery timings.
-4. For orders, the chatbot collects the required details.
-5. Pydantic validates the order information.
-6. `log_order` saves the order and total price in Google Sheets.
-7. The chatbot responds to the customer.
-Order Details Stored
-Name, item, quantity, pickup date, eggless preference and total price.
-Conclusion
-This project demonstrates how an AI agent can use tools, validate data and integrate with Google Sheets to automate a simple bakery ordering process.
+- CSV
+- Pandas
 
+## Result
+Successfully completed Day 5 tasks and learned tool calling, structured extraction, order logging and agent behaviour.
